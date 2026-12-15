@@ -1,0 +1,1580 @@
+{
+    "favorites": 347,
+    "featureFlag": true,
+    "keywords": [
+        "LED",
+        "Hexagon",
+        "HexaLeds",
+        "arduino",
+        "nano every",
+        "ws2812b",
+        "3Dprinter",
+        "glow",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "urlString": "HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons",
+    "downloadUrl": "https://content.instructables.com/FSB/SOZF/LEMTYSTI/FSBSOZFLEMTYSTI.jpg",
+    "publishDate": "2023-03-01 12:55:57.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/",
+    "title": "HEXA LEDs - Bluetooth Controlled Glowing Hexagons",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p>What you need to make your own HEXALEDs :<\/p>\n<p><br><\/p>\n<p>&gt; 3D printer or access to a 3D printer.<\/p>\n<p>&gt;<strong> White<\/strong> PLA filament &gt;&gt; <a href=\"https://www.machines-3d.com/filament-pla-machines3d-175mm-750g-pantone-blanc-114001-tpg-xml-367-1247.html\" rel=\"nofollow noopener noreferrer\">White PLA<\/a><\/p>\n<p>&gt; Basic Soldering skills + Soldering Iron<\/p>\n<p>&gt; Arduino Nano or Arduino Nano Every &gt;&gt; <a href=\"https://www.amazon.fr/AZDelivery-Atmega-compl%C3%A8tement-compatible-Arduino/dp/B078S8BJ8T?ref_=ast_sto_dp&amp;th=1\" rel=\"nofollow noopener noreferrer\">Nano<\/a> or <a href=\"https://www.gotronic.fr/art-arduino-nano-every-abx00033-30380.htm\" rel=\"nofollow noopener noreferrer\">Nano Every<\/a><\/p>\n<p>&gt; Bluetooth module HC06 &gt;&gt; <a href=\"https://www.amazon.fr/azdelivery-Bluetooth-Transceiver-RS232-TTL-Communication/dp/B07BHRGJLJ/ref=sr_1_4?keywords=hc+06&amp;qid=1674553762&amp;sr=8-4\" rel=\"nofollow noopener noreferrer\">HC-06<\/a><\/p>\n<p>&gt; 1000uF Capacitator<\/p>\n<p>&gt; Adressables RGB Leds (60LEDS/M) WS2812b Length depending on your pattern &gt;&gt; <a href=\"https://www.amazon.fr/Tesfish-Adressable-Individuellement-Intelligente-D%C3%A9coration/dp/B08T8BZ6LG/ref=sr_1_9?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=1U1O0AIIJLKL1&amp;keywords=ws2812b&amp;qid=1674553808&amp;sprefix=ws2812%2Caps%2C129&amp;sr=8-9\" rel=\"nofollow noopener noreferrer\">LED strip WS2812B 5M<\/a><\/p>\n<p>&gt; 5V Power Supply (20A) Power depending on the nb of LEDs in your project ( 60mA / LED) &gt;&gt; <a href=\"https://www.amazon.fr/Transformateur-geregelter-courts-circuits-%C3%BCberstromschutz-AC100-260/dp/B073GSGPPN/ref=sr_1_7?keywords=5v+20A&amp;qid=1677433422&amp;sr=8-7\" rel=\"nofollow noopener noreferrer\">Power Supply<\/a><\/p>\n<p>&gt; Wires &gt;&gt; <a href=\"https://www.amazon.fr/gp/product/B098JM714B/ref=ppx_yo_dt_b_asin_title_o07_s02?ie=UTF8&amp;th=1\" rel=\"nofollow noopener noreferrer\">Wires<\/a><\/p>\n<p>&gt; BreadBoard PCB 5cmx7cm &gt;&gt; <a href=\"https://www.amazon.fr/dp/B07FXBR41J?psc=1&amp;ref=ppx_yo2ov_dt_b_product_details\" rel=\"nofollow noopener noreferrer\">Breadboard PCB<\/a><\/p>\n<p>&gt; Simple Switch<\/p>\n<p>&gt; Double sided foam tape (19mm wide, 2mm thick) Length depending on your pattern.<\/p>\n<p>&gt; 3 or 4 wires cable depending on the number of LEDs (&lt;150LEDS 3 wires,&nbsp;&gt;150LEDS 4 wires).<\/p>\n<p>Ideally 5mm diameter &gt;&gt; <a href=\"https://www.amazon.fr/dp/B08N4BHL51?psc=1&amp;ref=ppx_yo2ov_dt_b_product_details\" rel=\"nofollow noopener noreferrer\">4 wires cable<\/a><\/p>\n<p>&gt; Female Power plug &gt;&gt; <a href=\"https://www.amazon.fr/gp/product/B083M3RV4J/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&amp;psc=1\" rel=\"nofollow noopener noreferrer\">Female power plug<\/a><\/p>\n<p>&gt; Female 4 Pins Header connector &gt;&gt; <a href=\"https://www.amazon.fr/gp/product/B07CC4V9ZY/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&amp;psc=1\" rel=\"nofollow noopener noreferrer\">Pin Headers<\/a><\/p>\n<p>&gt; Sand paper<\/p>\n<p>&gt; Cyanoacrylate glue<\/p>\n<p>&gt; Hot Glue Gun<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FOXQILVLEMTYS3Z.jpg",
+        "modifiedDate": "2023-02-27 12:35:32.0",
+        "width": 1536,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FSB/SOZF/LEMTYSTI/FSBSOZFLEMTYSTI.jpg",
+        "imageNotes": [],
+        "id": "FSBSOZFLEMTYSTI",
+        "height": 1280
+    },
+    "maxStepsAllowed": 151,
+    "id": "E4I0VPGLEIJMOHA",
+    "editVersion": 1610,
+    "views": 17202,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "Penolopy Bulnick",
+    "comments": 24,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FBD/KIKY/LCS1A3J4/FBDKIKYLCS1A3J4.jpg",
+        "urlString": "makeitglow2023",
+        "bannerUrl": "https://content.instructables.com/FBD/KIKY/LCS1A3J4/FBDKIKYLCS1A3J4.jpg",
+        "bannerFileId": "FBDKIKYLCS1A3J4",
+        "title": "Make it Glow Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 21,
+        "bannerUrlLarge": "https://content.instructables.com/FBD/KIKY/LCS1A3J4/FBDKIKYLCS1A3J4.jpg",
+        "prizeLevel": "Judges Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/FBD/KIKY/LCS1A3J4/FBDKIKYLCS1A3J4.jpg",
+        "hasAppleProducts": false,
+        "id": "VPQWGUFLCG8RT36",
+        "state": "closed",
+        "deadline": "2023-03-13 23:59:00",
+        "startDate": "2023-01-16 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "downloadUrl": "https://content.instructables.com/FDV/01YI/L47JOXQN/FDV01YIL47JOXQN.png",
+        "about": "",
+        "id": "M0U959OL47JOXQK",
+        "screenName": "Etienne Leroy",
+        "isAdmin": false,
+        "followersCount": 26,
+        "recent": [
+            {
+                "urlString": "Old-School-7-Segments-Mechanical-Wifi-Clock-and-Mo",
+                "downloadUrl": "https://content.instructables.com/FC7/3W2C/MGJQ2V4U/FC73W2CMGJQ2V4U.jpg",
+                "title": "\"Old School\" 7 Segments Mechanical Wifi Clock (and More...)"
+            },
+            {
+                "urlString": "ECLIPSE-the-Ring-Lamp-With-Progressive-Lighting-IR",
+                "downloadUrl": "https://content.instructables.com/FAS/TK54/LG54QC4B/FASTK54LG54QC4B.jpg",
+                "title": "The RING - Lamp With Progressive Lighting, IR Controlled"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 157,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_06.jpg",
+                    "modifiedDate": "2023-02-27 12:32:03.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOX/QILV/LEMTYS3Z/FOXQILVLEMTYS3Z.jpg",
+                    "imageNotes": [],
+                    "id": "FOXQILVLEMTYS3Z",
+                    "height": 1280
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_04.jpg",
+                    "modifiedDate": "2023-02-27 12:37:16.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTL/91F6/LEMTYSX2/FTL91F6LEMTYSX2.jpg",
+                    "imageNotes": [],
+                    "id": "FTL91F6LEMTYSX2",
+                    "height": 1548
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_02.jpg",
+                    "modifiedDate": "2023-02-27 12:38:04.0",
+                    "width": 1280,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRG/H5ZU/LEMTYT0R/FRGH5ZULEMTYT0R.jpg",
+                    "imageNotes": [],
+                    "id": "FRGH5ZULEMTYT0R",
+                    "height": 1920
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_09.jpg",
+                    "modifiedDate": "2023-02-27 12:38:55.0",
+                    "width": 1280,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQS/CPX9/LEMTYTES/FQSCPX9LEMTYTES.jpg",
+                    "imageNotes": [],
+                    "id": "FQSCPX9LEMTYTES",
+                    "height": 1920
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_01.jpg",
+                    "modifiedDate": "2023-02-27 12:38:57.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6E/SZZW/LEMTYTFB/F6ESZZWLEMTYTFB.jpg",
+                    "imageNotes": [],
+                    "id": "F6ESZZWLEMTYTFB",
+                    "height": 1280
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_11.jpg",
+                    "modifiedDate": "2023-02-27 12:41:48.0",
+                    "width": 1280,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGM/QC51/LEMTYUOM/FGMQC51LEMTYUOM.jpg",
+                    "imageNotes": [],
+                    "id": "FGMQC51LEMTYUOM",
+                    "height": 1920
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover_12.jpg",
+                    "modifiedDate": "2023-03-01 10:29:42.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FU3/RTOP/LEPOU66L/FU3RTOPLEPOU66L.jpg",
+                    "imageNotes": [],
+                    "id": "FU3RTOPLEPOU66L",
+                    "height": 1180
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/",
+            "id": "SS30PGLLEIJMOKC",
+            "title": "HEXA LEDs - Bluetooth Controlled Glowing Hexagons",
+            "body": "<p>With this instructables (my very first one !), I propose to you to make this glowing HEXA shaped light for your living room or for your gamer boy's room. As you can see, I was in that last case ;-).<\/p><p>The thing is, you can design your own pattern to fit your wall(s), ceiling or whatever surface to cover. Small one, giant one, everything is possible, thanks to the unique modular piece.<\/p><p>The light panel is controlled by an android app (sorry for the Apple ones !) computed on MIT App Inventor.<\/p><p>9 light patterns are available with a lot of adjustable parameters, such as hue, saturation, brightness, speed for the kinetic patterns, etc...And totally customizable for those who wants to go deeper.<\/p><p>The making of this project is quite simple if you have an access to a 3D printer.<\/p><p>You only need to have basic soldering skills and basic arduino computing skills.<\/p><p>Hope you\u2019ll enjoy !!!<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 93,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "blank_Pattern.jpg",
+                    "modifiedDate": "2023-02-26 05:44:09.0",
+                    "width": 1207,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYO/0GSF/LELEJ1FU/FYO0GSFLELEJ1FU.jpg",
+                    "imageNotes": [],
+                    "id": "FYO0GSFLELEJ1FU",
+                    "height": 1754
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pattern.jpg",
+                    "modifiedDate": "2023-02-24 07:09:14.0",
+                    "width": 791,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8U/KSBN/LEIJMSEQ/F8UKSBNLEIJMSEQ.jpg",
+                    "imageNotes": [{
+                        "top": 0.921407845812286,
+                        "left": 0.0730549984513198,
+                        "author": "etiennemure",
+                        "width": 0.41160655285357084,
+                        "noteID": "NTFGAHALEIJMSLX",
+                        "text": "Photo 1",
+                        "height": 0.05825041231298838
+                    }],
+                    "id": "F8UKSBNLEIJMSEQ",
+                    "height": 1500
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step1/Let-Your-Creativity-Talk-and-Design-Your-Own-Patte/",
+            "id": "S8NOQGYLEIJMOKD",
+            "title": "Let Your Creativity Talk and Design Your Own Pattern",
+            "body": "<p class=\"ql-align-justify\">The first thing to do is to print the blank pattern image, take a black marker and draw your own pattern using the 3 branches designs you can connect together.<\/p><p class=\"ql-align-justify\">Your imagination is the limit.<\/p><p class=\"ql-align-justify\">You will need 18 LEDs / Support&nbsp;(around 30cm LED Strip /Support).<\/p><p class=\"ql-align-justify\">You can choose to put the pattern on the wall and/or the Ceiling, even on two walls.<\/p><p class=\"ql-align-justify\">For this instructables I\u2019ll use this pattern for example (both wall and ceiling) (PHOTO 1)<\/p><p class=\"ql-align-justify\">When your pattern is designed you'll start by printing all the parts you need.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step1/Let-Your-Creativity-Talk-and-Design-Your-Own-Patte/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 335,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pattern_pieces.jpg",
+                    "modifiedDate": "2023-02-24 07:33:34.0",
+                    "width": 1500,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0M/73FA/LEIJMSWL/F0M73FALEIJMSWL.jpg",
+                    "imageNotes": [{
+                        "top": 0.917433820317327,
+                        "left": 0.10118631277709028,
+                        "author": "etiennemure",
+                        "width": 0.4811519481697063,
+                        "noteID": "NQ9PG1JLELEJJG7",
+                        "text": "Photo 3",
+                        "height": 0.07476058078467716
+                    }],
+                    "id": "F0M73FALEIJMSWL",
+                    "height": 2844
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Parts.jpg",
+                    "modifiedDate": "2023-02-24 08:05:19.0",
+                    "width": 2000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQT/J9G1/LEIJMTTL/FQTJ9G1LEIJMTTL.jpg",
+                    "imageNotes": [],
+                    "id": "FQTJ9G1LEIJMTTL",
+                    "height": 2000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Boitier.jpg",
+                    "modifiedDate": "2023-02-24 09:35:48.0",
+                    "width": 2000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F43/AUJI/LEIJNBRN/F43AUJILEIJNBRN.jpg",
+                    "imageNotes": [],
+                    "id": "F43AUJILEIJNBRN",
+                    "height": 1124
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FCH/BVJB/LEQ0TSH5/forge-derivs/7d79800f1/Corner_Diffuser_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Corner_Diffuser_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:28.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5D/SRRO/LEQ0TSJJ/F5DSRROLEQ0TSJJ.png",
+                        "imageNotes": [],
+                        "id": "F5DSRROLEQ0TSJJ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Corner_Diffuser_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:03.0",
+                    "downloadUrl": "https://content.instructables.com/FCH/BVJB/LEQ0TSH5/FCHBVJBLEQ0TSH5.stl",
+                    "id": "FCHBVJBLEQ0TSH5",
+                    "embedResourceUrl": "https://content.instructables.com/FCH/BVJB/LEQ0TSH5/FCHBVJBLEQ0TSH5.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F62/ELWE/LEQ0TSH6/forge-derivs/c87657ce1/Corner_Piece_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Corner_Piece_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:31.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F7N/D868/LEQ0TOGU/F7ND868LEQ0TOGU.png",
+                        "imageNotes": [],
+                        "id": "F7ND868LEQ0TOGU",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Corner_Piece_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:03.0",
+                    "downloadUrl": "https://content.instructables.com/F62/ELWE/LEQ0TSH6/F62ELWELEQ0TSH6.stl",
+                    "id": "F62ELWELEQ0TSH6",
+                    "embedResourceUrl": "https://content.instructables.com/F62/ELWE/LEQ0TSH6/F62ELWELEQ0TSH6.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQB/5O7V/LEQ0TSH7/forge-derivs/f1bd2c741/Diffuser_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Diffuser_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:31.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F8T/M0JY/LEQ0TOMM/F8TM0JYLEQ0TOMM.png",
+                        "imageNotes": [],
+                        "id": "F8TM0JYLEQ0TOMM",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Diffuser_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:04.0",
+                    "downloadUrl": "https://content.instructables.com/FQB/5O7V/LEQ0TSH7/FQB5O7VLEQ0TSH7.stl",
+                    "id": "FQB5O7VLEQ0TSH7",
+                    "embedResourceUrl": "https://content.instructables.com/FQB/5O7V/LEQ0TSH7/FQB5O7VLEQ0TSH7.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0N/LH9Y/LEQ0TSH8/forge-derivs/587333951/End_Cap_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "End_Cap_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F7X/2QIW/LEQ0SS3O/F7X2QIWLEQ0SS3O.png",
+                        "imageNotes": [],
+                        "id": "F7X2QIWLEQ0SS3O",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "End_Cap_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:04.0",
+                    "downloadUrl": "https://content.instructables.com/F0N/LH9Y/LEQ0TSH8/F0NLH9YLEQ0TSH8.stl",
+                    "id": "F0NLH9YLEQ0TSH8",
+                    "embedResourceUrl": "https://content.instructables.com/F0N/LH9Y/LEQ0TSH8/F0NLH9YLEQ0TSH8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYF/B14Z/LEQ0TSH9/forge-derivs/871330ad1/Housing_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Housing_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FX6/G4IS/LEQ0SUVF/FX6G4ISLEQ0SUVF.png",
+                        "imageNotes": [],
+                        "id": "FX6G4ISLEQ0SUVF",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Housing_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:04.0",
+                    "downloadUrl": "https://content.instructables.com/FYF/B14Z/LEQ0TSH9/FYFB14ZLEQ0TSH9.stl",
+                    "id": "FYFB14ZLEQ0TSH9",
+                    "embedResourceUrl": "https://content.instructables.com/FYF/B14Z/LEQ0TSH9/FYFB14ZLEQ0TSH9.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FVF/T2YF/LEQ0TSHA/forge-derivs/40f30e231/Lid_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Lid_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F87/OG7U/LEQ0TOMN/F87OG7ULEQ0TOMN.png",
+                        "imageNotes": [],
+                        "id": "F87OG7ULEQ0TOMN",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Lid_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:05.0",
+                    "downloadUrl": "https://content.instructables.com/FVF/T2YF/LEQ0TSHA/FVFT2YFLEQ0TSHA.stl",
+                    "id": "FVFT2YFLEQ0TSHA",
+                    "embedResourceUrl": "https://content.instructables.com/FVF/T2YF/LEQ0TSHA/FVFT2YFLEQ0TSHA.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FHU/W4B0/LEQ0TSHB/forge-derivs/2a2fb5721/Start_Cap_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Start_Cap_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F67/FMX4/LEQ0ST7G/F67FMX4LEQ0ST7G.png",
+                        "imageNotes": [],
+                        "id": "F67FMX4LEQ0ST7G",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Start_Cap_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:05.0",
+                    "downloadUrl": "https://content.instructables.com/FHU/W4B0/LEQ0TSHB/FHUW4B0LEQ0TSHB.stl",
+                    "id": "FHUW4B0LEQ0TSHB",
+                    "embedResourceUrl": "https://content.instructables.com/FHU/W4B0/LEQ0TSHB/FHUW4B0LEQ0TSHB.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F2R/HAQ7/LEQ0TSHC/forge-derivs/70a420e81/Support_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Support_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMV/STVE/LEQ0TSJK/FMVSTVELEQ0TSJK.png",
+                        "imageNotes": [],
+                        "id": "FMVSTVELEQ0TSJK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Support_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:05.0",
+                    "downloadUrl": "https://content.instructables.com/F2R/HAQ7/LEQ0TSHC/F2RHAQ7LEQ0TSHC.stl",
+                    "id": "F2RHAQ7LEQ0TSHC",
+                    "embedResourceUrl": "https://content.instructables.com/F2R/HAQ7/LEQ0TSHC/F2RHAQ7LEQ0TSHC.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FMN/ORL5/LEQ0TSHD/forge-derivs/ac668b311/Tenon_HEXA.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Tenon_HEXA.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-03-01 11:23:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F8Y/B6D7/LEQ0SUVG/F8YB6D7LEQ0SUVG.png",
+                        "imageNotes": [],
+                        "id": "F8YB6D7LEQ0SUVG",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Tenon_HEXA.stl",
+                    "modifiedDate": "2023-03-01 11:23:06.0",
+                    "downloadUrl": "https://content.instructables.com/FMN/ORL5/LEQ0TSHD/FMNORL5LEQ0TSHD.stl",
+                    "id": "FMNORL5LEQ0TSHD",
+                    "embedResourceUrl": "https://content.instructables.com/FMN/ORL5/LEQ0TSHD/FMNORL5LEQ0TSHD.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step2/Print-the-Parts-According-to-Your-Pattern/",
+            "id": "SAEOMA1LEIJNF7W",
+            "title": "Print the Parts According to Your Pattern",
+            "body": "<p class=\"ql-align-justify\">All the .STL files are available down here. I designed everything with Fusion360.<\/p><p class=\"ql-align-justify\">The tricky part was to keep transparency to the PLA. I made several trials to finally adopt 1mm thickness for the diffusers. It is a good balance between transparency, strength and elasticity (for clip on and clip off to the supports).<\/p><p class=\"ql-align-justify\">Another thing important to me was I didn't want we see the light spots of the LEDs themselves, but just a uniform glow. For that I had to put the LED strip a little far from the visible surface of the diffuser.<\/p><p class=\"ql-align-justify\">Of course you\u2019ll print everything with <strong>White PLA<\/strong> to keep this transparency to the diffusers. Think of using the same PLA for all the diffusers. If not, it may appears some differences in their final aspect when they'll be backlit.<\/p><p class=\"ql-align-justify\"><strong><u>What you need to print&nbsp;<\/u><\/strong>: Let\u2019s take an example with my HEXA LEDs, which counts 19 Supports (9 on the wall and 10 on the Ceiling) (PHOTO 3)<\/p><p class=\"ql-align-justify\">For this configuration, you will need&nbsp;to print :<\/p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19 Supports<\/p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19 Tenons<\/p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17 Diffusers + 2 Corner Diffusers<\/p><p class=\"ql-align-justify\">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 Corner piece<\/p><p class=\"ql-align-justify\">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 Start Cap<\/p><p class=\"ql-align-justify\">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16 End Caps<\/p><p class=\"ql-align-justify\">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 Electronic Housing<\/p><p class=\"ql-align-justify\">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 Electronic Lid<\/p><p class=\"ql-align-justify\"><br><\/p><p class=\"ql-align-justify\">Open the STL files in your slicer software and generate the GCode.<\/p><p class=\"ql-align-justify\"><strong><u>Supports needed for<\/u><\/strong>&nbsp;: Diffuser, Support, Corner Diffuser, corner piece, electronic housing and electronic lid.<\/p><p>My printer settings (PRUSA MK3+)&nbsp;: Layer 0.2mm. Infill 10%. On a smooth bed.<\/p><p class=\"ql-align-justify\">Diffusers, Corner Diffusers and lid will be printed upside down.<\/p><p class=\"ql-align-justify\">It takes about 2 hours for a Support to print , 3 hours for a Diffuser, 5 hours for the electronic box(housing and lid), 30 min for the corner piece and few minutes for an End_Cap, a start cap or a Tenon.<\/p><p>Unfortunately, Diffuser and Support can\u2019t be printed together on my 3D printer bed due to lack of space.<\/p><p>If you have a 3D printer with a bigger bed maybe you could print several pieces together.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step2/Print-the-Parts-According-to-Your-Pattern/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 116,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pattern_DataLine.jpg",
+                    "modifiedDate": "2023-02-24 07:58:58.0",
+                    "width": 1500,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4R/MYHZ/LEIJMTFG/F4RMYHZLEIJMTFG.jpg",
+                    "imageNotes": [{
+                        "top": 0.9284596853172873,
+                        "left": 0.08380766716499015,
+                        "author": "etiennemure",
+                        "width": 0.399747006675141,
+                        "noteID": "NAUNBBOLEIJMTHL",
+                        "text": "Photo 4",
+                        "height": 0.05449501381303904
+                    }],
+                    "id": "F4RMYHZLEIJMTFG",
+                    "height": 2844
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pattern_power-supply.jpg",
+                    "modifiedDate": "2023-02-24 07:46:17.0",
+                    "width": 1500,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9Q/0MKX/LEIJMT79/F9Q0MKXLEIJMT79.jpg",
+                    "imageNotes": [{
+                        "top": 0.925914369854492,
+                        "left": 0.12084902854428621,
+                        "author": "etiennemure",
+                        "width": 0.4543010855817547,
+                        "noteID": "NVOD1JZLEIJMTHY",
+                        "text": "Photo 5",
+                        "height": 0.06448853248054492
+                    }],
+                    "id": "F9Q0MKXLEIJMT79",
+                    "height": 2844
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step3/Diagram-the-Connections-Between-the-LEDs-Strips-Da/",
+            "id": "SUDYQA3LEIJNF8A",
+            "title": "Diagram the Connections Between the LEDs Strips (Data Pins)",
+            "body": "<p class=\"ql-align-justify\">The LEDs strip's data pins <strong>MUST ALWAYS<\/strong> be connected <strong>from DOut to DIn<\/strong>. The green Data wire coming from the Arduino Nano must be connected to the DIn plot of the first strip.<\/p><p class=\"ql-align-justify\">For the End Branches, I prefered connecting them Inwards and not Outwards (It\u2019s up to you, but keep this in mind when installing the LED strips)<\/p><p class=\"ql-align-justify\">The blue arrows on the diagram represent the arrows ON the LEDs strips.<\/p><p class=\"ql-align-justify\">The Red arrows on the diagram are the green wires you need to solder. (PHOTO 4)<\/p><p class=\"ql-align-justify\">If you\u2019re using more than 150 LEDS you'll have to use an extra +5V wire because of the loss of power along the strip of LEDs. (PHOTO 5)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step3/Diagram-the-Connections-Between-the-LEDs-Strips-Da/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 39,
+            "files": [],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step4/Sand-the-Supports-and-Diffusers/",
+            "id": "SLU0FWILEIJNF8E",
+            "title": "Sand the Supports and Diffusers",
+            "body": "<p class=\"ql-align-justify\">Before gluing the supports together accordingly to your pattern, you must sand the ends of the supports so they'll fit correctly together.&nbsp;<\/p><p class=\"ql-align-justify\">You can also lightly sand the 3 ends of the diffusers so they can be perfectly flat.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step4/Sand-the-Supports-and-Diffusers/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 186,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20230124_175151.jpg",
+                    "modifiedDate": "2023-02-24 08:04:08.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBQ/IQT9/LEIJMTRC/FBQIQT9LEIJMTRC.jpg",
+                    "imageNotes": [],
+                    "id": "FBQIQT9LEIJMTRC",
+                    "height": 2268
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20230124_175613.jpg",
+                    "modifiedDate": "2023-02-24 08:04:14.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F64/MSPY/LEIJMTRD/F64MSPYLEIJMTRD.jpg",
+                    "imageNotes": [{
+                        "top": 0.8929049988310258,
+                        "left": 0.370360258375426,
+                        "author": "etiennemure",
+                        "width": 0.18813371964763875,
+                        "noteID": "N8R1GSJLEIJMTTJ",
+                        "text": "Photo 6",
+                        "height": 0.07275078552865778
+                    }],
+                    "id": "F64MSPYLEIJMTRD",
+                    "height": 2268
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "start-cap.jpg",
+                    "modifiedDate": "2023-02-26 07:44:02.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F3N/2I80/LELEJMTG/F3N2I80LELEJMTG.jpg",
+                    "imageNotes": [{
+                        "top": 0.8091854723581827,
+                        "left": 0.14595815654444702,
+                        "author": "etiennemure",
+                        "width": 0.27004426962658323,
+                        "noteID": "NWBLE6ZLELEJN18",
+                        "text": "Photo 6a",
+                        "height": 0.08468747661921726
+                    }],
+                    "id": "F3N2I80LELEJMTG",
+                    "height": 1920
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step5/Glue-the-Supports-and-Tenons-With-Cyano-Glue/",
+            "id": "SU7JDKILEIJNF8F",
+            "title": "Glue the Supports and Tenons With Cyano Glue",
+            "body": "<p class=\"ql-align-justify\">If your pattern is large, keep in mind you\u2019ll need some space on your desk or table to assemble the supports together.&nbsp;If you have not enough space think to divide your pattern in 2 or 3 parts before final assembly.<\/p><p class=\"ql-align-justify\">Put a drop of Cyano Glue inside the holes of 2 Supports and insert the tenon between the 2 parts. Maintain firmly during 1 minute. Take care of the good alignment of the 2 pieces. You can use a straight piece of wood (or other) to be sure the 2 Supports are well aligned. (PHOTO 6)<\/p><p class=\"ql-align-justify\">Continue on and on until all the supports are glued together according to your pattern.<\/p><p class=\"ql-align-justify\">Glue the start cap to your first support. Put a drop of glue inside the hole and place the start cap. Press for one minute and that's it. (PHOTO 6a. )<\/p><p>If you plan to create a pattern with wall AND ceiling pieces, glue the corner piece to either the wall or ceiling pattern. The soldering between wall and ceiling patterns will be done during the wall installation, at the end of the project.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step5/Glue-the-Supports-and-Tenons-With-Cyano-Glue/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 148,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "nb_leds.JPG",
+                    "modifiedDate": "2023-02-28 13:12:15.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9U/EC0T/LEO9F6O7/F9UEC0TLEO9F6O7.jpg",
+                    "imageNotes": [{
+                        "top": 0.8303778892613725,
+                        "left": 0.17875104739448588,
+                        "author": "etiennemure",
+                        "width": 0.17787487805052862,
+                        "noteID": "NN8TB25LEO9F6QN",
+                        "text": "Photo 6b",
+                        "height": 0.06365976224609979
+                    }],
+                    "id": "F9UEC0TLEO9F6O7",
+                    "height": 1061
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Tined_Plots.jpg",
+                    "modifiedDate": "2023-02-24 08:10:49.0",
+                    "width": 2268,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FU5/UL5A/LEIJMUGG/FU5UL5ALEIJMUGG.jpg",
+                    "imageNotes": [{
+                        "top": 0.8869625777351139,
+                        "left": 0.33018554726851396,
+                        "author": "etiennemure",
+                        "width": 0.38350577844229145,
+                        "noteID": "NDPIPMXLEIJMUHN",
+                        "text": "Photo 7",
+                        "height": 0.06448853248054492
+                    }],
+                    "id": "FU5UL5ALEIJMUGG",
+                    "height": 2976
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step6/Cut-and-Tin-the-LEDs-Strips-Before-Placing-Them-on/",
+            "id": "S3OMXQGLEIJNF8J",
+            "title": "Cut and Tin the LEDs Strips Before Placing Them on the Supports",
+            "body": "<p>According to your pattern cut the desired number of strips (5,6,7 or 12 LEDs /strip). (PHOTO 6b)<\/p><p>5 LEDs/strip&nbsp;<strong>Only for the first strip<\/strong> (1 LED less on this strip to get some space for the cables to enter the pattern and soldering them on the LEDs strip)<\/p><p>6 LEDs/strip&nbsp;for the dead end branches<\/p><p>7 LEDs/ strip <strong>Only for the support connected to the corner strip<\/strong>&nbsp;(1 additionnal LED for this strip to fill the corner piece). Forget this if you\u2019re making an \"one wall\u201d pattern.<\/p><p>12 LEDs/strip&nbsp;for the connection between 2 supports<\/p><p>&nbsp;Take care to cut the strip right in the middle of the copper pad.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<\/p><p>Before gluing them on the supports, I recommend you to tin all the end copper plots.&nbsp;&nbsp;(You could also do it when the strips are in place on the supports but you might melt the PLA&nbsp;&nbsp;underneath.) (PHOTO 7)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step6/Cut-and-Tin-the-LEDs-Strips-Before-Placing-Them-on/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 119,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "no_overlaps.jpg",
+                    "modifiedDate": "2023-02-24 08:16:29.0",
+                    "width": 1588,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F12/03O3/LEIJMUVD/F1203O3LEIJMUVD.jpg",
+                    "imageNotes": [{
+                        "top": 0.055246082052462196,
+                        "left": 0.32485484112382307,
+                        "author": "etiennemure",
+                        "width": 0.3310984994666807,
+                        "noteID": "NRGX9G7LEIJMV0O",
+                        "text": "Photo 8",
+                        "height": 0.07953100381270134
+                    }],
+                    "id": "F1203O3LEIJMUVD",
+                    "height": 1753
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "strips_glued.jpg",
+                    "modifiedDate": "2023-02-24 08:13:47.0",
+                    "width": 1814,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRH/NNRG/LEIJMUK8/FRHNNRGLEIJMUK8.jpg",
+                    "imageNotes": [],
+                    "id": "FRHNNRGLEIJMUK8",
+                    "height": 2477
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "arrows.jpg",
+                    "modifiedDate": "2023-02-27 10:48:45.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZ8/JGQO/LEMTYKEJ/FZ8JGQOLEMTYKEJ.jpg",
+                    "imageNotes": [{
+                        "top": 0.8852023553951383,
+                        "left": 0.06583173134247183,
+                        "author": "etiennemure",
+                        "width": 0.20522084725269898,
+                        "noteID": "NGQYHCRLEMTYKIL",
+                        "text": "Photo 8a",
+                        "height": 0.07850891622378939
+                    }],
+                    "id": "FZ8JGQOLEMTYKEJ",
+                    "height": 1331
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pattern_Numbers.jpg",
+                    "modifiedDate": "2023-02-24 07:09:55.0",
+                    "width": 1500,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FG9/H5VH/LEIJMSG6/FG9H5VHLEIJMSG6.jpg",
+                    "imageNotes": [{
+                        "top": 0.9239949541416883,
+                        "left": 0.06645318356750049,
+                        "author": "etiennemure",
+                        "width": 0.3665401760363327,
+                        "noteID": "NM5V01ULEIJMSM0",
+                        "text": "Photo 8b",
+                        "height": 0.06325761031292085
+                    }],
+                    "id": "FG9H5VHLEIJMSG6",
+                    "height": 2844
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step7/Time-to-Glue-the-LEDs-Strips-on-the-Supports/",
+            "id": "SECSK6XLEIJNF8M",
+            "title": "Time to Glue the LEDs Strips on the Supports",
+            "body": "<p>Now that your supports are glued together, the LED strips cut and tinned, it\u2019s time to stick the LEDs strips on the supports.<\/p><p>Before peeling the adhesive verify that the strips don\u2019t overlap in the middle of the support. (PHOTO 8)<\/p><p>Just peel the adhesive and put them in place.<\/p><p class=\"ql-align-justify\">Take care of the arrows on the LED strips from beginning to End of the line. (PHOTO 8a)<\/p><p class=\"ql-align-justify\">For this, keep your data line diagram near you when doing this.<\/p><p class=\"ql-align-justify\">I recommend you to number on a sketch the first led and the last led of each strip. You\u2019ll need this information later. <strong>Keep in mind that the very first LED is number 0and NOT number 1 (<\/strong>PHOTO 8b)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step7/Time-to-Glue-the-LEDs-Strips-on-the-Supports/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 101,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "soldering2.jpg",
+                    "modifiedDate": "2023-02-24 08:21:45.0",
+                    "width": 1190,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F30/APVG/LEIJMV4G/F30APVGLEIJMV4G.jpg",
+                    "imageNotes": [{
+                        "top": 0.9243704787109277,
+                        "left": 0.24613331403081767,
+                        "author": "etiennemure",
+                        "width": 0.534268917219352,
+                        "noteID": "N3I4EN3LEIJMVRK",
+                        "text": "Photo 9",
+                        "height": 0.06576120931288706
+                    }],
+                    "id": "F30APVGLEIJMV4G",
+                    "height": 2822
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "tournevis.jpg",
+                    "modifiedDate": "2023-02-26 07:37:54.0",
+                    "width": 1660,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F35/NF6Y/LELEJMC0/F35NF6YLELEJMC0.jpg",
+                    "imageNotes": [{
+                        "top": 0.13947070584018767,
+                        "left": 0.0822195176918197,
+                        "author": "etiennemure",
+                        "width": 0.33380983013720716,
+                        "noteID": "NFS572ZLELEJMDY",
+                        "text": "Photo 9a",
+                        "height": 0.06365976224609979
+                    }],
+                    "id": "F35NF6YLELEJMC0",
+                    "height": 1920
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "soldering1.jpg",
+                    "modifiedDate": "2023-02-24 08:21:42.0",
+                    "width": 1588,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9I/FT4U/LEIJMV4F/F9IFT4ULEIJMV4F.jpg",
+                    "imageNotes": [{
+                        "top": 0.8661618019617129,
+                        "left": 0.22970989368056782,
+                        "author": "etiennemure",
+                        "width": 0.42675750586359995,
+                        "noteID": "NE85B9LLEIJMV8U",
+                        "text": "Photo 10",
+                        "height": 0.06450940981290396
+                    }],
+                    "id": "F9IFT4ULEIJMV4F",
+                    "height": 2151
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step8/Soldering-the-LEDs/",
+            "id": "SEIRCDRLEIJNF8Q",
+            "title": "Soldering the LEDs",
+            "body": "<p>Here comes the trickiest part of the project.<\/p><p>Cut and tin&nbsp;pieces of copper wire. Small ones for the connections in the middle of the support and longer green ones for the dead end branches data wires. Solder all the strips together. (PHOTO 9)<\/p><p class=\"ql-align-justify\">If your data wire is too thick to enter the small rail on the support, you can enlarge it with the tip of a flat screwdriver. (PHOTO 9a)<\/p><p>+5V with +5V ( Beginning or End of the strip, don\u2019t matter).<\/p><p>GND with GND ( Beginning or End of the strip, don\u2019t matter).<\/p><p>DOut with&nbsp;DIn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PHOTO 10)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step8/Soldering-the-LEDs/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 536,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20230127_134008.jpg",
+                    "modifiedDate": "2023-02-24 08:32:06.0",
+                    "width": 2825,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVC/FWFF/LEIJMX53/FVCFWFFLEIJMX53.jpg",
+                    "imageNotes": [{
+                        "top": 0.8268552671007318,
+                        "left": 0.13118550683335967,
+                        "author": "etiennemure",
+                        "width": 0.23424772242025266,
+                        "noteID": "NXPH68ULEIJMX84",
+                        "text": "Photo 11",
+                        "height": 0.08702092348024099
+                    }],
+                    "id": "FVCFWFFLEIJMX53",
+                    "height": 1911
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electronic_Diagram.jpg",
+                    "modifiedDate": "2023-03-01 12:40:56.0",
+                    "width": 1969,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRZ/L2WM/LEQ0TZ8Y/FRZL2WMLEQ0TZ8Y.jpg",
+                    "imageNotes": [{
+                        "top": 0.9032849019274212,
+                        "left": 0.022316025835960936,
+                        "author": "etiennemure",
+                        "width": 0.22872983959351323,
+                        "noteID": "NBK9EQELEQ0TZFL",
+                        "text": "Electronic Diagram",
+                        "height": 0.07352486870559159
+                    }],
+                    "id": "FRZL2WMLEQ0TZ8Y",
+                    "height": 1205
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BreadBoard.jpg",
+                    "modifiedDate": "2023-03-01 12:40:53.0",
+                    "width": 1969,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FM9/MJN3/LEQ0TZ8X/FM9MJN3LEQ0TZ8X.jpg",
+                    "imageNotes": [{
+                        "top": 0.8743486943567539,
+                        "left": 0.35244458267595175,
+                        "author": "etiennemure",
+                        "width": 0.24914314667311474,
+                        "noteID": "NUNTY3ALEQ0TZFC",
+                        "text": "Breadboard Diagram",
+                        "height": 0.09084542798598239
+                    }],
+                    "id": "FM9MJN3LEQ0TZ8X",
+                    "height": 1205
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics1.jpg",
+                    "modifiedDate": "2023-02-24 08:44:02.0",
+                    "width": 1814,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F44/INR0/LEIJMXMF/F44INR0LEIJMXMF.jpg",
+                    "imageNotes": [],
+                    "id": "F44INR0LEIJMXMF",
+                    "height": 1924
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics4.jpg",
+                    "modifiedDate": "2023-02-24 08:44:10.0",
+                    "width": 1840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FP5/1KLX/LEIJMXMI/FP51KLXLEIJMXMI.jpg",
+                    "imageNotes": [],
+                    "id": "FP51KLXLEIJMXMI",
+                    "height": 1336
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics5.jpg",
+                    "modifiedDate": "2023-02-24 08:44:12.0",
+                    "width": 1777,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIJ/VBTX/LEIJMXMJ/FIJVBTXLEIJMXMJ.jpg",
+                    "imageNotes": [{
+                        "top": 0.8437754949856965,
+                        "left": 0.16914358167673793,
+                        "author": "etiennemure",
+                        "width": 0.30826604659344403,
+                        "noteID": "N1UI0XXLEIJMZBU",
+                        "text": "Photo 12",
+                        "height": 0.09077632198019034
+                    }],
+                    "id": "FIJVBTXLEIJMXMJ",
+                    "height": 1588
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics6.jpg",
+                    "modifiedDate": "2023-02-24 08:44:14.0",
+                    "width": 1663,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTQ/XETY/LEIJMXMK/FTQXETYLEIJMXMK.jpg",
+                    "imageNotes": [],
+                    "id": "FTQXETYLEIJMXMK",
+                    "height": 1587
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics2.jpg",
+                    "modifiedDate": "2023-02-24 08:44:06.0",
+                    "width": 2499,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMI/8QL1/LEIJMXMG/FMI8QL1LEIJMXMG.jpg",
+                    "imageNotes": [],
+                    "id": "FMI8QL1LEIJMXMG",
+                    "height": 1487
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "electronics3.jpg",
+                    "modifiedDate": "2023-02-24 08:44:08.0",
+                    "width": 1907,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4G/NJSQ/LEIJMXMH/F4GNJSQLEIJMXMH.jpg",
+                    "imageNotes": [{
+                        "top": 0.02409714037467496,
+                        "left": 0.018516584260194112,
+                        "author": "etiennemure",
+                        "width": 0.2861212352217952,
+                        "noteID": "NK0O3UZLEIJN0QX",
+                        "text": "Photo 13",
+                        "height": 0.08453820181263379
+                    }],
+                    "id": "F4GNJSQLEIJMXMH",
+                    "height": 1588
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step9/The-Electronics/",
+            "id": "SCPBIMKLEIJNF8U",
+            "title": "The Electronics",
+            "body": "<p><strong><u>The choice of the microcontroller : <\/u><\/strong><\/p><p>Depending on <strong>the number of LEDs<\/strong> you plan to use in your project, <strong>the choice of the Microcontroller is important<\/strong>.&nbsp;&nbsp;&nbsp;&nbsp;<\/p><p>I say that because I experienced an issue with this.<\/p><p>When I&nbsp;was coding and testing the light patterns of my HexaLeds on the arduino IDE, I was making the tests with only the wall part of my pattern (162 LEDs). Everything was OK with the Arduino Nano. But in the end, when I was ready to hang everything on the wall and the ceiling, I wanted to upload the code for the entire Pattern (342 LEDs) and then it went wrong. The Nano had not enough RAM to support the code for such an amount of LEDs.<\/p><p>I needed 2.5Ko RAM and the Nano has only 2 Ko RAM !!!<\/p><p>Only one solution: changing the microcontroller for one which has enough RAM. At least 3 Ko RAM for my project.<\/p><p>The thing was, I already printed the electronic housing, soldered the Nano on the breadboard, and I didn't want to start eveything over. During my researches, I discovered the \"Arduino Nano Every\" which is the same board as the Nano (dimensions, Pins Out) but with another chip (ATMega4809) which has 6 Ko of RAM (enough for my project) .&nbsp;<\/p><p>So, If you plan to use less than 250 LEDs you can use the Classic Nano.<\/p><p>If you plan to use more than 250 LEDs, consider using the Nano Every.<\/p><p>If you plan to use another board (Mega for example) , you surely need to redesign the electronic housing to fit the bigger board.<\/p><p><br><\/p><p><strong><u>Soldering the electronics :<\/u><\/strong><\/p><p>For this project I used a Breadboard PCB ( PHOTO 11).<\/p><p>The connections between the holes are the same as on a classic breadboard.<\/p><p>You\u2019ll find the electronic diagram as well as the breadboard diagram in the image files.<\/p><p>Solder the Nano, the Capacitator (note that in my case I soldered 2 capacitators of 470uF in derivation, for a total of<\/p><p>2 x 470uF = 940 uF) and the jumper wires.<\/p><p><strong>Don\u2019t solder the HC-06 BT Module directly on the PCB. <\/strong>Use the female 4 Pins header connector, so you\u2019ll be able to disconnect easily the HC-06 for uploading the code to the Arduino Nano.<\/p><p>Solder wires on the power plug and on the switch. Connect them to the PCB according to the diagram.<\/p><p>Solder the 4 wires of the cable according to the breadboard diagram.<\/p><p>Between the first Support and the electronic housing, I cut the cable to 75 cm length . Up to you to cut this cable to the desired length.<\/p><p>Where the 4 wires cable enter the start cap : Red wire : +5V on the LED strip, Black wire : GND on the LED Strip, Green wire : DIn on the LED Strip, Yellow wire : extra +5V if more than 150 LEDs. Think to place a shrink tube before soldering the yellow and orange wires ;-) (PHOTO 12)<\/p><p>I recommend you to put some hot glue to secure the cable, both at start (inside housing) and finish (inside start cap).<\/p><p>Put some hot glue underneath the PCB and place it in the case . (PHOTO 13)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step9/The-Electronics/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 132,
+            "files": [{
+                "image": false,
+                "embedType": "NONE",
+                "name": "HexaTestCode.ino",
+                "modifiedDate": "2023-02-24 08:58:30.0",
+                "downloadUrl": "https://content.instructables.com/F6U/3ALJ/LEIJN1YD/F6U3ALJLEIJN1YD.ino",
+                "id": "F6U3ALJLEIJN1YD"
+            }],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step10/Time-to-Test-the-Hardware/",
+            "id": "S63VUILLEIJNF95",
+            "title": "Time to Test the Hardware",
+            "body": "<p>Before sticking everything on the wall, I recommend you to test the LEDs, to be sure that everything is well connected.<\/p><p>Open the HexaTestCode.ino just below in Arduino IDE.<\/p><p>Modifiy the NUM_LEDs variable to fit the number of LEDs in you project.<\/p><p>Modify the LED_PIN variable if not connected to pin D3 on your arduino.<\/p><p>Connect the arduino via USB to your computer. Disconnect the BT Module and upload the HexaTestCode.ino just modified.<\/p><p>(Remember that you <strong>MUST<\/strong> disconnect the Bluetooth Module before uploading to the Arduino.)<\/p><p>&nbsp;Insert the male power plug from the 5V power supply into the female power plug on the housing.<\/p><p>Turn On the switch.<\/p><p>The Leds should light up in red, one by one from the first to the final one.<\/p><p>If OK then you\u2019re good to continue.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step10/Time-to-Test-the-Hardware/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 315,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "library.JPG",
+                    "modifiedDate": "2023-02-28 10:23:52.0",
+                    "width": 696,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FU6/XO1C/LEO9ETQM/FU6XO1CLEO9ETQM.jpg",
+                    "imageNotes": [{
+                        "top": 0.8611441718207465,
+                        "left": 0.029454022988505746,
+                        "author": "etiennemure",
+                        "width": 0.33045977011494254,
+                        "noteID": "N18TJBXLEO9ETXS",
+                        "text": "Photo 13a",
+                        "height": 0.11861773899623326
+                    }],
+                    "id": "FU6XO1CLEO9ETQM",
+                    "height": 504
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "arduino.jpg",
+                    "modifiedDate": "2023-02-28 13:25:30.0",
+                    "width": 1030,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA1/2TWQ/LEO9F9AA/FA12TWQLEO9F9AA.jpg",
+                    "imageNotes": [{
+                        "top": 0.779775539960322,
+                        "left": 0.7195937584510966,
+                        "author": "etiennemure",
+                        "width": 0.2406263439422927,
+                        "noteID": "N1WOR5GLEO9F9CA",
+                        "text": "Photo 13b",
+                        "height": 0.06368037127476252
+                    }],
+                    "id": "FA12TWQLEO9F9AA",
+                    "height": 1058
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "HEXA_LEDS.ino",
+                    "modifiedDate": "2023-03-01 12:49:36.0",
+                    "downloadUrl": "https://content.instructables.com/FCD/1S13/LEQ0TZKD/FCD1S13LEQ0TZKD.ino",
+                    "id": "FCD1S13LEQ0TZKD"
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step11/Modify-the-Main-Arduino-Code-to-Fit-Your-Pattern/",
+            "id": "SX0VR3BLEIJNF98",
+            "title": "Modify the Main Arduino Code to Fit Your Pattern",
+            "body": "<p>First you have to download FastLed library from there: <a href=\"https://github.com/FastLED/fastled-fastled.github.io\" rel=\"nofollow noopener noreferrer\">Fast LED Library<\/a> (click the green \"Code\" Button and Download ZIP).<\/p><p>To install FastLed library : In Arduino IDE : Sketch &gt; Include Library &gt; add ZIP Library. Then point to the ZIP file you just downloaded from GitHub. (PHOTO 13a)<\/p><p><br><\/p><p>Open the HEXA_LEDS.ino file just below in Arduino IDE. (PHOTO 13b)<\/p><p>The code is fully commented so it will be easy for you to modify even if you\u2019re a beginner in Arduino computing.<\/p><p>&gt;&gt;&gt; NUM_LEDS is the total number of LEDs in your pattern. In my case 342. (Red arrow #1)<\/p><p>&gt;&gt;&gt; LED_PIN is the pin number where you connect the data wire of the LEDs on the Arduino. Default : D3. (Red arrow #2)<\/p><p>&gt;&gt;&gt; int endwall = 162 (Red arrow #3) Enter the number of the last LED of your wall structure (in case of wall + ceiling pattern). In my case, I wanted to split colors between the wall and the ceiling patterns.<\/p><p>If you made a \"one wall\" pattern, put here the number of the LED you want. The app will split colors between the LEDs before and the LEDs after this number. (Red arrow #3)<\/p><p>&gt;&gt;&gt; int hexa[144]\u2026 Change the number 144 with the total number of LEDs shaping entire hexagon(s) in your design.(72 LEDs / Hexagon. So in my case 2 entire hexagons of 72 LEDs = 144 LEDs)<\/p><p>All the following numbers (Red arrow #4) are the numbers of each LED shaping the entire hexagons in my pattern . You\u2019ll have to change these numbers according to your pattern.&nbsp;It will be easy to do with the Number diagram you did earlier ;-) This variable is necessary for the \u201cHEXA\u201d and \u201cHEXA+\u201d&nbsp;Light Patterns.<\/p><p><br><\/p><p>You don\u2019t need to modify the rest of the code (except if you want to create new light patterns or modify the existing ones).<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step11/Modify-the-Main-Arduino-Code-to-Fit-Your-Pattern/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 31,
+            "files": [],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step12/Upload-the-Main-Code-to-the-Arduino/",
+            "id": "SELLHPFLEIJNF99",
+            "title": "Upload the Main Code to the Arduino",
+            "body": "<p>Connect the Arduino Nano to your computer, disconnect the BlueTooth Module and upload the HEXA_LEDS.ino file just modified. (Remember that you <strong>MUST<\/strong> disconnect the Bluetooth Module before uploading to the Arduino.)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step12/Upload-the-Main-Code-to-the-Arduino/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 299,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Blocks.JPG",
+                    "modifiedDate": "2023-02-24 09:04:31.0",
+                    "width": 2543,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAJ/NCGT/LEIJN3IQ/FAJNCGTLEIJN3IQ.jpg",
+                    "imageNotes": [],
+                    "id": "FAJNCGTLEIJN3IQ",
+                    "height": 1236
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Home.JPG",
+                    "modifiedDate": "2023-02-24 09:06:39.0",
+                    "width": 1682,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FE7/K1K4/LEIJN3PL/FE7K1K4LEIJN3PL.jpg",
+                    "imageNotes": [],
+                    "id": "FE7K1K4LEIJN3PL",
+                    "height": 1223
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Menu.JPG",
+                    "modifiedDate": "2023-02-24 09:06:41.0",
+                    "width": 1683,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQ6/SXAW/LEIJN3PM/FQ6SXAWLEIJN3PM.jpg",
+                    "imageNotes": [],
+                    "id": "FQ6SXAWLEIJN3PM",
+                    "height": 1230
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "APP.jpg",
+                    "modifiedDate": "2023-02-28 12:31:19.0",
+                    "width": 1474,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW9/MMTA/LEO9F3V6/FW9MMTALEO9F3V6.jpg",
+                    "imageNotes": [],
+                    "id": "FW9MMTALEO9F3V6",
+                    "height": 1236
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "HEXA_LEDS.apk",
+                    "modifiedDate": "2023-03-14 02:25:35.0",
+                    "downloadUrl": "https://content.instructables.com/FDI/SHI3/LF6V0N0V/FDISHI3LF6V0N0V.apk",
+                    "id": "FDISHI3LF6V0N0V"
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step13/Install-Android-App/",
+            "id": "SIKOQMOLEIJNF9A",
+            "title": "Install Android App",
+            "body": "<p>I build the app with the MIT App inventor. A really easy way to code an app without any knowledge in app coding. It all works by blocks you put together to build the app (like in Scratch) &gt;&gt; <a href=\"https://appinventor.mit.edu/explore/get-started\" rel=\"nofollow noopener noreferrer\"> MIT App Inventor<\/a><\/p><p>Download the HexaLEDS.apk file just below and install it on your mobile phone.<\/p><p>I also provide the .aia file (the one you can open as a project in MIT app inventor webpage). Just in case, for those who wants to see how it works or implement the app with new light patterns. <a href=\"https://drive.google.com/file/d/1WP7vQJv9DJQ-HUD7NOPCdGyEGmBIP9Sd/view?usp=share_link\" rel=\"nofollow noopener noreferrer\">HEXA_LEDS.aia<\/a><\/p><p>Once installed, open the app. Press on BT CONNECT. Default name of the module is \"HC-06\". <a href=\"https://maker.pro/arduino/projects/how-to-change-the-bluetooth-module-name-easily-with-arduino\" rel=\"nofollow noopener noreferrer\">If you want to rename it<\/a>.<\/p><p>If this is the first time you're appairing this module you'll have to enter the password. Generaly 1234 or 0000. Then click ENTER.<\/p><p>The app allows you to control 9 patterns such as Solid, Fire (created by <a href=\"https://www.youtube.com/@kriegsman/videos\" rel=\"nofollow noopener noreferrer\">Mark Kriegsman<\/a>), Rainbow, Beats, Dots, Hexa, Hexa plus, Split and Noise. For each pattern you can change differents parameters such as hue, saturation, luminosity, color palettes, speed, scale, etc\u2026<\/p><p>The app is sending bytes via Bluetooth to the Arduino. These bytes are stocked in an array , taking names :&nbsp;dataIn[0 to 6].<\/p><p>The first byte (dataIn[0]) is always the number 255 which indicates this is the first number of the array. In order to right classify the bytes received.<\/p><p>dataIn[1] : Light pattern or OFF button (Integer between 0 and 11)<\/p><p>dataIn[2] : Thumb position of first slider (integer 0 to 254)<\/p><p>dataIn[3] : Thumb position of second slider (integer 0 to 254)<\/p><p>dataIn[4] : Thumb position of third slider (integer 0 to 254)<\/p><p>dataIn[5] : Thumb position of fourth slider (integer 0 to 254)<\/p><p>dataIn[6] : Palette selection button (integer 1 to 3)<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step13/Install-Android-App/"
+        },
+        {
+            "stepIndex": 14,
+            "wordCount": 109,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "double-face.jpg",
+                    "modifiedDate": "2023-02-24 09:19:55.0",
+                    "width": 1814,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7R/JUSR/LEIJN8CL/F7RJUSRLEIJN8CL.jpg",
+                    "imageNotes": [{
+                        "top": 0.9021718958176419,
+                        "left": 0.0328527597503555,
+                        "author": "etiennemure",
+                        "width": 0.3906427974274246,
+                        "noteID": "NG1IV6YLEIJN8EU",
+                        "text": "Photo 14",
+                        "height": 0.07327200631278576
+                    }],
+                    "id": "F7RJUSRLEIJN8CL",
+                    "height": 2477
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "mouting1.jpg",
+                    "modifiedDate": "2023-02-24 09:25:56.0",
+                    "width": 1588,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYU/RD88/LEIJN9JY/FYURD88LEIJN9JY.jpg",
+                    "imageNotes": [],
+                    "id": "FYURD88LEIJN9JY",
+                    "height": 2129
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "mouting2.jpg",
+                    "modifiedDate": "2023-02-24 09:29:00.0",
+                    "width": 1500,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FON/7KBH/LEIJN9VC/FON7KBHLEIJN9VC.jpg",
+                    "imageNotes": [],
+                    "id": "FON7KBHLEIJN9VC",
+                    "height": 2244
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step14/Installation-on-the-Wall-Andor-Ceiling/",
+            "id": "SZGIRW6LEIJNF9H",
+            "title": "Installation on the Wall And/or Ceiling",
+            "body": "<p>First, you have to install double sided tape on the back of the supports. No need to cover the entire support.<\/p><p>Just 3 or 4 cm per branch is enough. PHOTO 14<\/p><p>Peel the double sided tape and <strong>install the pattern with the corner piece first .<\/strong><\/p><p>You may need a stool to install the structure properly. Ask a friend to help you levelling.<\/p><p>Do the same with the other pattern. No need to glue the second support to the corner piece.<\/p><p>Take care of leveling and orthogonality of the 2 patterns.<\/p><p>You could also put double sided tape on the Electronics housing to stick it on the wall.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step14/Installation-on-the-Wall-Andor-Ceiling/"
+        },
+        {
+            "stepIndex": 15,
+            "wordCount": 44,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "mouting3.jpg",
+                "modifiedDate": "2023-02-24 09:32:56.0",
+                "width": 1588,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FX4/KNGC/LEIJNASK/FX4KNGCLEIJNASK.jpg",
+                "imageNotes": [
+                    {
+                        "top": 0.16546703184616435,
+                        "left": 0.6513862497623022,
+                        "author": "etiennemure",
+                        "width": 0.3240825014665175,
+                        "noteID": "N2RG5MGLEIJNB9P",
+                        "text": "Ceiling",
+                        "height": 0.07452380581276888
+                    },
+                    {
+                        "top": 0.5726148192156725,
+                        "left": 0.6453842659053883,
+                        "author": "etiennemure",
+                        "width": 0.2692657249093421,
+                        "noteID": "NSBEJUVLEIJNB9Q",
+                        "text": "Wall",
+                        "height": 0.07135257149903754
+                    },
+                    {
+                        "top": 0.3563587658928985,
+                        "left": 0.4726170410857353,
+                        "author": "etiennemure",
+                        "width": 0.3628951227149515,
+                        "noteID": "N3QL2ESLELEJDDI",
+                        "text": "Extra +5V wire",
+                        "height": 0.06368037127476252
+                    }
+                ],
+                "id": "FX4KNGCLEIJNASK",
+                "height": 2095
+            }],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step15/Connect-the-Wall-and-the-Ceiling-LED-Strips/",
+            "id": "S84D6L6LEIJNF9M",
+            "title": "Connect the Wall and the Ceiling LED Strips",
+            "body": "<p>Last soldering...on the ceiling ! : Solder +5V with +5V, GND with GND and DOut(wall) with Din(ceiling).<\/p><p>If you have more than 150 LEDs, solder the wire coming from the power supply (Orange Wire on the picture) to the +5V of the ceiling pattern.<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step15/Connect-the-Wall-and-the-Ceiling-LED-Strips/"
+        },
+        {
+            "stepIndex": 16,
+            "wordCount": 68,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "clips.gif",
+                    "modifiedDate": "2023-03-01 10:35:37.0",
+                    "width": 431,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7W/FM2I/LEPOU6AX/F7WFM2ILEPOU6AX.gif",
+                    "imageNotes": [],
+                    "id": "F7WFM2ILEPOU6AX",
+                    "height": 696
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "install.jpg",
+                    "modifiedDate": "2023-03-01 12:27:58.0",
+                    "width": 1364,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FK9/31JH/LEQ0TVOI/FK931JHLEQ0TVOI.jpg",
+                    "imageNotes": [],
+                    "id": "FK931JHLEQ0TVOI",
+                    "height": 1920
+                }
+            ],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step16/Install-the-Light-Diffusers-and-the-End-Caps/",
+            "id": "STEK2XNLEIJNF9P",
+            "title": "Install the Light Diffusers and the End Caps",
+            "body": "<p>Simply clip all the diffusers on the supports. Use the Corner diffusers for both supports connected to the Corner piece.<\/p><p>Some adjustments are sometimes needed. A bit of paper sanding on the end of the diffusers and you're good. No need to glue the diffusers.<\/p><p>Install the end caps. If falling, a little bit of cyano glue will help to hold them in place.<\/p><p>And you're done !<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step16/Install-the-Light-Diffusers-and-the-End-Caps/"
+        },
+        {
+            "stepIndex": 17,
+            "wordCount": 10,
+            "files": [],
+            "showUrl": "/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step17/Enjoy-Your-HEXA-LEDs-/",
+            "id": "S7ZZXUNLEIJNF9Q",
+            "title": "Enjoy Your HEXA LEDs !",
+            "body": "<p>I\u2019m French, so sorry if my English is not perfect\u2026 &nbsp;<\/p>",
+            "url": "https://www.instructables.com/HEXA-LEDs-Bluetooth-Controlled-Glowing-Hexagons/step17/Enjoy-Your-HEXA-LEDs-/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "arduino",
+            "title": "Arduino",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/E4I0VPGLEIJMOHA",
+    "modifiedDate": "2023-04-12 05:46:41.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [
+        {
+            "image": false,
+            "embedType": "NONE",
+            "name": "HEXA_LEDS.apk",
+            "modifiedDate": "2023-03-06 23:42:53.0",
+            "downloadUrl": "https://content.instructables.com/F46/EGNO/LEWU2BY5/F46EGNOLEWU2BY5.apk",
+            "id": "F46EGNOLEWU2BY5"
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "QR_Code.jpg",
+            "modifiedDate": "2023-03-06 23:41:39.0",
+            "width": 183,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FIZ/FOL2/LEWU2BW1/FIZFOL2LEWU2BW1.jpg",
+            "imageNotes": [],
+            "id": "FIZFOL2LEWU2BW1",
+            "height": 183
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "QR_Code.JPG",
+            "modifiedDate": "2023-02-24 09:07:21.0",
+            "width": 174,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FOR/UOBI/LEIJN3RU/FORUOBILEIJN3RU.jpg",
+            "imageNotes": [],
+            "id": "FORUOBILEIJN3RU",
+            "height": 171
+        },
+        {
+            "image": false,
+            "embedType": "NONE",
+            "name": "HEXA_LEDS.ino",
+            "modifiedDate": "2023-02-28 11:45:56.0",
+            "downloadUrl": "https://content.instructables.com/FFQ/XC8N/LEO9F1UK/FFQXC8NLEO9F1UK.ino",
+            "id": "FFQXC8NLEO9F1UK"
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "BreadBoard.jpg",
+            "modifiedDate": "2023-02-26 06:12:54.0",
+            "width": 1969,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F9Y/5BVI/LELEJBSK/F9Y5BVILELEJBSK.jpg",
+            "imageNotes": [{
+                "top": 0.8920193620033017,
+                "left": 0.3051159245003708,
+                "author": "etiennemure",
+                "width": 0.3617943598161008,
+                "noteID": "N4T5J3DLELEJMNG",
+                "text": "Breadboard Diagram",
+                "height": 0.06979712343967215
+            }],
+            "id": "F9Y5BVILELEJBSK",
+            "height": 1205
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Electronic_Diagram.jpg",
+            "modifiedDate": "2023-02-24 08:33:29.0",
+            "width": 1969,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FNX/UN4U/LEIJMXCR/FNXUN4ULEIJMXCR.jpg",
+            "imageNotes": [{
+                "top": 0.8354237638655584,
+                "left": 0.04194808904426602,
+                "author": "etiennemure",
+                "width": 0.29904234175658506,
+                "noteID": "NJ48DXFLELEJMNC",
+                "text": "Electronic Diagram",
+                "height": 0.07723200494284832
+            }],
+            "id": "FNXUN4ULEIJMXCR",
+            "height": 1205
+        }
+    ],
+    "suppliesFiles": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Nano.jpg",
+            "modifiedDate": "2023-02-24 06:54:14.0",
+            "width": 800,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FSU/YM4X/LEIJMRCA/FSUYM4XLEIJMRCA.jpg",
+            "imageNotes": [{
+                "top": 0.10037345784704238,
+                "left": 0.025182074023341966,
+                "author": "etiennemure",
+                "width": 0.48886942120623533,
+                "noteID": "NSYSGSWLEIJMRCO",
+                "text": "Arduino Nano",
+                "height": 0.09705619681246494
+            }],
+            "id": "FSUYM4XLEIJMRCA",
+            "height": 800
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "HC-06.jpg",
+            "modifiedDate": "2023-02-24 06:32:18.0",
+            "width": 700,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FAA/IHNN/LEIJMPR1/FAAIHNNLEIJMPR1.jpg",
+            "imageNotes": [{
+                "top": 0.02,
+                "left": 0.06642857142857143,
+                "author": "etiennemure",
+                "width": 0.49857142857142855,
+                "noteID": "N7QRH2XLEIJMQ4R",
+                "text": "Bluetooth module HC-06",
+                "height": 0.14666666666666667
+            }],
+            "id": "FAAIHNNLEIJMPR1",
+            "height": 525
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "WS2812B_.jpg",
+            "modifiedDate": "2023-02-24 06:31:13.0",
+            "width": 522,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FKG/6G3U/LEIJMPQU/FKG6G3ULEIJMPQU.jpg",
+            "imageNotes": [],
+            "id": "FKG6G3ULEIJMPQU",
+            "height": 327
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "20230127_134008.jpg",
+            "modifiedDate": "2023-02-24 06:27:07.0",
+            "width": 2825,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FJM/Y1Z1/LEIJMPIR/FJMY1Z1LEIJMPIR.jpg",
+            "imageNotes": [{
+                "top": 0.7966779556362885,
+                "left": 0.1112102471112567,
+                "author": "etiennemure",
+                "width": 0.3435176743874052,
+                "noteID": "NATR5DMLEIJMPLM",
+                "text": "BreadBoard PCB",
+                "height": 0.09328997334804379
+            }],
+            "id": "FJMY1Z1LEIJMPIR",
+            "height": 1911
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Pin_Header.jpg",
+            "modifiedDate": "2023-02-24 06:27:04.0",
+            "width": 784,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FX2/YPWF/LEIJMPIF/FX2YPWFLEIJMPIF.jpg",
+            "imageNotes": [{
+                "top": 0.046511627906976744,
+                "left": 0.0063562977070711095,
+                "author": "etiennemure",
+                "width": 0.34309099158462214,
+                "noteID": "N8SD1VKLEIJMPJD",
+                "text": "Female 4 Pins Header connector",
+                "height": 0.1212624584717608
+            }],
+            "id": "FX2YPWFLEIJMPIF",
+            "height": 602
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Capacitator.jpg",
+            "modifiedDate": "2023-02-24 06:33:10.0",
+            "width": 800,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F8S/89VC/LEIJMPTS/F8S89VCLEIJMPTS.jpg",
+            "imageNotes": [{
+                "top": 0.7252509252879544,
+                "left": 0.4079406293745938,
+                "author": "etiennemure",
+                "width": 0.4463082382068094,
+                "noteID": "NMOW5LKLEIJMQ4S",
+                "text": "1000uF Capacitator",
+                "height": 0.0895036642487927
+            }],
+            "id": "F8S89VCLEIJMPTS",
+            "height": 800
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Switches.jpg",
+            "modifiedDate": "2023-02-24 06:34:52.0",
+            "width": 800,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FVO/0NF3/LEIJMPZE/FVO0NF3LEIJMPZE.jpg",
+            "imageNotes": [{
+                "top": 0.0296875,
+                "left": 0.148125,
+                "author": "etiennemure",
+                "width": 0.30625,
+                "noteID": "N4EGLONLEIJMQ4W",
+                "text": "Switch",
+                "height": 0.165625
+            }],
+            "id": "FVO0NF3LEIJMPZE",
+            "height": 640
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "power_plug.jpg",
+            "modifiedDate": "2023-02-24 06:39:54.0",
+            "width": 800,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FRB/NDSC/LEIJMQ3G/FRBNDSCLEIJMQ3G.jpg",
+            "imageNotes": [{
+                "top": 0.14328930718429309,
+                "left": 0.03475829435594595,
+                "author": "etiennemure",
+                "width": 0.5264234062057288,
+                "noteID": "NJCWVTOLEIJMQ4U",
+                "text": "Female Power Plug",
+                "height": 0.11205691347990329
+            }],
+            "id": "FRBNDSCLEIJMQ3G",
+            "height": 800
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Cable.jpg",
+            "modifiedDate": "2023-02-24 06:44:16.0",
+            "width": 500,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FYE/V4RB/LEIJMQ87/FYEV4RBLEIJMQ87.jpg",
+            "imageNotes": [{
+                "top": 0.162,
+                "left": 0,
+                "author": "etiennemure",
+                "width": 0.606,
+                "noteID": "N4XJ1DKLEIJMQ9E",
+                "text": "4 wires cable",
+                "height": 0.164
+            }],
+            "id": "FYEV4RBLEIJMQ87",
+            "height": 500
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "double_face.jpg",
+            "modifiedDate": "2023-02-24 06:52:35.0",
+            "width": 800,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FHO/XMWJ/LEIJMR80/FHOXMWJLEIJMR80.jpg",
+            "imageNotes": [{
+                "top": 0.8132941313188408,
+                "left": 0.1852524059250648,
+                "author": "etiennemure",
+                "width": 0.6878571403357815,
+                "noteID": "N0CIL94LEIJMR9P",
+                "text": "Double Sided adhesive tape 19mm wide",
+                "height": 0.13961737981189085
+            }],
+            "id": "FHOXMWJLEIJMR80",
+            "height": 880
+        }
+    ],
+    "status": "PUBLISHED",
+    "featuredDate": "2023-03-01 16:54:36.0"
+}
