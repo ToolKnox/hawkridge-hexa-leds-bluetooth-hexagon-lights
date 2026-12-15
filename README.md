@@ -222,6 +222,8 @@ How it talks to the Nano: the app sends 7 bytes: a start byte 255, the pattern n
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-hexa-leds-bluetooth-hexagon-lights/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=hexa-leds-bluetooth-hexagon-lights)
 - [Bill of Material (PDF)](docs/HEXA%20LEDs%20-%20Bluetooth%20Hexagon%20Wall%20and%20Ceiling%20Lights%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/HEXA%20LEDs%20-%20Bluetooth%20Hexagon%20Wall%20and%20Ceiling%20Lights%20-%20remix%20-%20Build%20Guide.pdf)
 
